@@ -9,6 +9,5 @@ class Product extends Model
 {
     use HasFactory;
 
-    // Tambahkan ini agar Laravel mengizinkan input data ke kolom ini
     protected $fillable = ['name', 'category', 'price_r', 'price_l', 'price_j'];
 }
